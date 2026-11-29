@@ -1,5 +1,18 @@
 [
   {
+    "title": "Inverse model for predict turbidity current characteristics based on graph neural networks",
+    "url": "https://doi.org/10.23967/wccm.2026.163",
+    "authors": [
+      "Vladimir Dorneles Jr",
+      "K. Ruschel",
+      "*Lucas S. Kupssinskü",
+      "B. Scapin"
+    ],
+    "venue": "World Congress on Computational Mechanics and European Congress on Computational Methods in Applied Sciences and Engineering (WCCM-ECCOMAS)",
+    "year": 2026,
+    "type": "conference"
+  },
+  {
     "title": "A Comparative Evaluation of Open-Weight LLMs for Geoscientific Tasks",
     "authors": [
       "Otávio Parraga",
@@ -453,9 +466,23 @@
       "Rodrigo C. Barros",
       "*Lucas S. Kupssinskü"
     ],
-    "venue": "arXiv preprint arXiv:2602.13151",
+    "venue": "International Joint Conference on Neural Networks (IJCNN)",
     "year": 2026,
-    "type": "preprint"
+    "type": "conference"
+  },
+  {
+    "title": "Aprendizaje de máquina explicativo para entender los determinantes sociales y clínicos de la diabetes de tipo 2 en México",
+    "authors": [
+      "Mario Daniel Cervantes-Guerrero",
+      "Carlos E. Galván-Tejada",
+      "Miguel Cruz",
+      "Jorge I. Galván-Tejada",
+      "Rodrigo C. Barros",
+      "*Lucas S. Kupssinskü"
+    ],
+    "venue": "Revista de Investigación e Innovación en Ciencias de la Salud",
+    "year": 2025,
+    "type": "journal"
   },
   {
     "title": "Unlocking the potential of vision-language models for mammography analysis",

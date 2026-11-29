@@ -66,6 +66,12 @@
           "topic": "Machine Unlearning",
           "start": 2025,
           "github": "https://github.com/JoaoVitorBoer"
+        },
+        {
+          "name": "Arthur Merode Germano",
+          "coadvisee": false,
+          "topic": "A definir",
+          "start": 2026
         }
       ]
     },
