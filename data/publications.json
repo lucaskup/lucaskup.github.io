@@ -1,5 +1,28 @@
 [
   {
+    "title": "Genome based stratification identifies Parkinson's disease prognostic groups with reproducible motor progression differences",
+    "url": "https://doi.org/10.1038/s41531-026-01676-2",
+    "authors": [
+      "Rafaela Ravazio",
+      "Daniel Teixeira-dos-Santos",
+      "Christian Mattjie",
+      "Alvaro de Oliveira Franco",
+      "Marco Antônio De Bastiani",
+      "Andrei Bieger",
+      "Eduardo R. Zimmer",
+      "Joana Meneguzzo Pasquali",
+      "*Lucas S. Kupssinskü",
+      "Rodrigo C. Barros",
+      "Marco A. M. Schlindwein",
+      "Lara Angi Souza",
+      "Thomas Hugentobler Schlickmann",
+      "Artur F. S. Schuh"
+    ],
+    "venue": "npj Parkinson's Disease",
+    "year": 2026,
+    "type": "journal"
+  },
+  {
     "title": "Inverse model for predict turbidity current characteristics based on graph neural networks",
     "url": "https://doi.org/10.23967/wccm.2026.163",
     "authors": [
@@ -1012,20 +1035,6 @@
       "João Carlos Gluz"
     ],
     "venue": "Proceedings of the XV Brazilian Symposium on Information Systems (SBSI)",
-    "year": 2019,
-    "type": "conference"
-  },
-  {
-    "title": "Hermes: Um Modelo de Interface de Linguagem Natural para Transformação em Software",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=Uona1HYAAAAJ&citation_for_view=Uona1HYAAAAJ:WF5omc3nYNoC",
-    "authors": [
-      "Michael William Chagas",
-      "Kleinner Farias",
-      "Lucian Gonçales",
-      "*Lucas Kupssinskü",
-      "João Carlos Gluz"
-    ],
-    "venue": "Simpósio Brasileiro de Sistemas de Informação (SBSI)",
     "year": 2019,
     "type": "conference"
   },
