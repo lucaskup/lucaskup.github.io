@@ -33,6 +33,13 @@
           "coadvisee": true,
           "topic": "Graph Neural Networks in Reservoir Modeling",
           "start": 2026
+        },
+        {
+          "name": "Arthur Sperhacke Bianchessi",
+          "coadvisee": false,
+          "topic": "Long Context",
+          "start": 2026,
+          "github": "https://github.com/ArthurSBianchessi"
         }
       ]
     },
@@ -40,11 +47,12 @@
       "level": "Master's",
       "members": [
         {
-          "name": "Arthur Sperhacke Bianchessi",
+          "name": "Yasmin Aguirre",
           "coadvisee": false,
-          "topic": "Long Context",
-          "start": 2025,
-          "github": "https://github.com/ArthurSBianchessi"
+          "topic": "Context-Aware Bayesian Attention Mechanism",
+          "start": 2026,
+          "github": "https://github.com/4gu1rr3",
+          "website": "http://lattes.cnpq.br/8464337074401045"
         },
         {
           "name": "Lucas Monteiro Fraga",
@@ -72,6 +80,12 @@
           "coadvisee": false,
           "topic": "A definir",
           "start": 2026
+        },
+        {
+          "name": "Marcelo Martins Felisberto",
+          "coadvisee": false,
+          "topic": "A definir",
+          "start": 2026
         }
       ]
     },
@@ -86,35 +100,24 @@
           "github": "https://github.com/Joao-Druschel"
         },
         {
-          "name": "Yasmin Aguirre",
-          "coadvisee": false,
-          "topic": "Long Context",
-          "start": 2026,
-          "github": "https://github.com/4gu1rr3",
-          "website": "http://lattes.cnpq.br/8464337074401045"
-        },
-        {
           "name": "Arthur Domingues Fachel Nunes",
           "coadvisee": false,
           "topic": "Vision Language Models aplicados às Geociências",
           "start": 2024
-        },
-        {
-          "name": "Rafael Brondani Prestes",
-          "coadvisee": false,
-          "topic": "Machine Unlearning",
-          "start": 2026
-        },
-        {
-          "name": "Marcelo Martins Felisberto",
-          "coadvisee": false,
-          "topic": "Machine Unlearning",
-          "start": 2026
         }
       ]
     }
   ],
   "alumni": [
+    {
+      "name": "Arthur Sperhacke Bianchessi",
+      "coadvisee": false,
+      "level": "Master's",
+      "topic": "Positional Priors for Context-Length Extrapolation in Transformers",
+      "start": 2025,
+      "finish": 2026,
+      "github": "https://github.com/ArthurSBianchessi"
+    },
     {
       "name": "Pedro Wagner",
       "coadvisee": false,
@@ -179,6 +182,16 @@
       "start": 2021,
       "finish": 2023,
       "github": "https://github.com/usbMarc"
+    },
+    {
+      "name": "Yasmin Aguirre",
+      "coadvisee": false,
+      "level": "Undergraduate",
+      "topic": "CABAM: Context Aware Bayesian Attention Mechanism",
+      "start": 2026,
+      "finish": 2026,
+      "github": "https://github.com/4gu1rr3",
+      "website": "http://lattes.cnpq.br/8464337074401045"
     },
     {
       "name": "Ramiro N. Barros",
@@ -251,7 +264,7 @@
       "level": "Undergraduate",
       "topic": "Aplicação de Machine Learning com Radiômica e Deep Learning na Classificação de Lesões de Pele",
       "start": 2024,
-      "finish": 2025,
+      "finish": 2026,
       "github": "https://github.com/4gu1rr3",
       "website": "http://lattes.cnpq.br/8464337074401045"
     },
@@ -282,6 +295,22 @@
       "topic": "Vision Language Models aplicados às Geociências",
       "start": 2024,
       "finish": 2024
+    },
+    {
+      "name": "Rafael Brondani Prestes",
+      "coadvisee": false,
+      "topic": "Machine Unlearning",
+      "start": 2026,
+      "level": "Undergraduate",
+      "finish": 2026
+    },
+    {
+      "name": "Marcelo Martins Felisberto",
+      "coadvisee": false,
+      "topic": "Machine Unlearning",
+      "start": 2026,
+      "level": "Undergraduate",
+      "finish": 2026
     }
   ]
 }

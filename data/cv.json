@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-13",
+  "updated": "2026-12-23",
   "profile": {
     "name": "Lucas Silveira Kupssinskü",
     "title_en": "Associate Professor · Deep Learning Researcher",
@@ -65,8 +65,8 @@
       "title_pt": "Professor Adjunto",
       "institution": "Pontifical Catholic University of Rio Grande do Sul (PUCRS)",
       "institution_pt": "Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS)",
-      "detail_en": "School of Technology and Graduate Program in Computer Science. Co-leader of the MALTA research group. Member of the Coordinating Committee of the School of Technology undergraduate programs (since 2023) and of its Scientific Committee (2024–2025).",
-      "detail_pt": "Escola Politécnica e Programa de Pós-Graduação em Ciência da Computação. Coordenador adjunto do grupo de pesquisa MALTA. Membro da Comissão Coordenadora dos cursos de graduação da Escola Politécnica (desde 2023) e da Comissão Científica (2024–2025)."
+      "detail_en": "School of Technology and Graduate Program in Computer Science. Co-leader of the MALTA research group. Member of the Coordinating Committee of the Graduate Program in Computer Science and of the Core Faculty Committee (NDE) of the B.Sc. in Data Science and Artificial Intelligence (since 2026). Member of the Coordinating Committee of the School of Technology undergraduate programs (2023–2026) and of its Scientific Committee (2024–2025).",
+      "detail_pt": "Escola Politécnica e Programa de Pós-Graduação em Ciência da Computação. Coordenador adjunto do grupo de pesquisa MALTA. Membro da Comissão Coordenadora do Programa de Pós-Graduação em Ciência da Computação e do Núcleo Docente Estruturante (NDE) do Bacharelado em Ciência de Dados e Inteligência Artificial (desde 2026). Membro da Comissão Coordenadora dos cursos de graduação da Escola Politécnica (2023–2026) e da Comissão Científica (2024–2025)."
     },
     {
       "start": 2021, "end": 2022, "kind": "academic",
@@ -251,6 +251,7 @@
     { "year": 2026, "en": "Best Paper Award (first place), BRACIS 2026, for \"Latent Fact-Checking: Detecting Misinformation through Activation Engineering\".", "pt": "Best Paper Award (primeiro lugar), BRACIS 2026, pelo artigo \"Latent Fact-Checking: Detecting Misinformation through Activation Engineering\"." },
     { "year": 2026, "en": "Advisor of the Best Work of the Major Area, 27th Undergraduate Research Fair (Salão de Iniciação Científica), PUCRS. Student: João Pedro Martins.", "pt": "Orientador do Melhor Trabalho da Grande Área, 27º Salão de Iniciação Científica, PUCRS. Orientando: João Pedro Martins." },
     { "year": 2026, "en": "Advisor of two Highlighted Works, 27th Undergraduate Research Fair, PUCRS. Students: Yasmin Cardozo Aguirre and João Pedro Martins.", "pt": "Orientador de dois Trabalhos Destaque, 27º Salão de Iniciação Científica, PUCRS. Orientandos: Yasmin Cardozo Aguirre e João Pedro Martins." },
+    { "year": 2026, "en": "Best paper nominee, undergraduate track, II ERAMIA-RS (SBC).", "pt": "Concorrente a melhor artigo, track de graduação, II ERAMIA-RS (SBC)." },
     { "year": 2026, "en": "Class patron (paraninfo) of the 3rd and 4th graduating classes of the B.Sc. in Data Science and Artificial Intelligence, PUCRS.", "pt": "Paraninfo da terceira e da quarta turmas de formandos do Bacharelado em Ciência de Dados e Inteligência Artificial, PUCRS." },
     { "year": 2025, "en": "Advisor of a Highlighted Work, 26th Undergraduate Research Fair, PUCRS. Student: Yasmin Cardozo Aguirre.", "pt": "Orientador de Trabalho Destaque, 26º Salão de Iniciação Científica, PUCRS. Orientanda: Yasmin Cardozo Aguirre." },
     { "year": 2025, "en": "Class patron of the 1st graduating class and honored professor of the 2nd graduating class of the B.Sc. in Data Science and Artificial Intelligence, PUCRS.", "pt": "Paraninfo da primeira turma e professor homenageado da segunda turma de formandos do Bacharelado em Ciência de Dados e Inteligência Artificial, PUCRS." },
@@ -294,7 +295,9 @@
       { "year": 2023, "en": "Co-organizer, Artificial Intelligence Workshop, PUCRS", "pt": "Coorganizador, Workshop de Inteligência Artificial, PUCRS" }
     ],
     "institutional": [
-      { "start": 2023, "end": null, "en": "Member of the Coordinating Committee, School of Technology undergraduate programs, PUCRS", "pt": "Membro da Comissão Coordenadora dos cursos de graduação da Escola Politécnica, PUCRS" },
+      { "start": 2026, "end": null, "en": "Member of the Coordinating Committee, Graduate Program in Computer Science, PUCRS", "pt": "Membro da Comissão Coordenadora do Programa de Pós-Graduação em Ciência da Computação, PUCRS" },
+      { "start": 2026, "end": null, "en": "Member of the Core Faculty Committee (NDE), B.Sc. in Data Science and Artificial Intelligence, PUCRS", "pt": "Membro do Núcleo Docente Estruturante (NDE) do Bacharelado em Ciência de Dados e Inteligência Artificial, PUCRS" },
+      { "start": 2023, "end": 2026, "en": "Member of the Coordinating Committee, School of Technology undergraduate programs, PUCRS", "pt": "Membro da Comissão Coordenadora dos cursos de graduação da Escola Politécnica, PUCRS" },
       { "start": 2024, "end": 2025, "en": "Member of the Scientific Committee, School of Technology, PUCRS", "pt": "Membro da Comissão Científica da Escola Politécnica, PUCRS" },
       { "start": 2025, "end": 2025, "en": "External evaluator for undergraduate research scholarships, Graduate Program in Applied Computing, Unisinos", "pt": "Avaliador externo para concessão de bolsas de Iniciação Científica e Tecnológica, PPG em Computação Aplicada, Unisinos" },
       { "start": 2023, "end": 2023, "en": "Faculty hiring committee, Computer Science, PUCRS (Call 006/2023)", "pt": "Banca de seleção de professores de Computação, PUCRS (Edital 006/2023)" },
