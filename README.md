@@ -19,8 +19,11 @@ and generates `sitemap.xml` with lastmod dates taken from git history.
   from OpenAlex and live in `data/metrics.json`. The homepage hero and the CV
   both read that file. The deploy workflow runs
   `node scripts/update-metrics.js` before every build, so each deploy
-  publishes fresh numbers; to refresh without a content change, trigger the
-  workflow by hand (Actions → Build and deploy → Run workflow). If OpenAlex is
+  publishes fresh numbers. The workflow also runs on a weekly schedule
+  (Mondays 09:00 UTC), so the numbers refresh without a content change; to
+  refresh sooner, trigger the workflow by hand (Actions → Build and deploy →
+  Run workflow). GitHub pauses scheduled workflows after 60 days without
+  repository activity and sends an email with a button to re-enable them. If OpenAlex is
   unreachable, or the citation count falls by more than 20%, the build uses
   the committed `data/metrics.json`. Running the script locally and committing
   the JSON updates that fallback.

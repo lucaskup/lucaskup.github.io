@@ -3,6 +3,10 @@ name: Build and deploy to GitHub Pages
 on:
   push:
     branches: [master]
+  # Weekly rebuild (Mondays 09:00 UTC, 06:00 in Brasília) so the citation
+  # metrics from OpenAlex stay fresh without a content change.
+  schedule:
+    - cron: '0 9 * * 1'
   workflow_dispatch:
 
 permissions:
