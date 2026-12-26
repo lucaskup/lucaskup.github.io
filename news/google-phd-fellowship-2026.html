@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-palette="omarchy">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -28,7 +28,7 @@
     "publisher": { "@type": "Organization", "name": "MALTA · PUCRS" }
   }
   </script>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="../favicon-omarchy.svg" />
   <script>
     // Apply stored theme/language before first paint to avoid a flash.
     (function () {
@@ -36,8 +36,7 @@
         var d = document.documentElement;
         d.setAttribute('data-theme', localStorage.getItem('theme') ||
           (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
-        var p = localStorage.getItem('palette');
-        if (p === 'omarchy') d.setAttribute('data-palette', p);
+        if (localStorage.getItem('palette') === 'dracula') d.removeAttribute('data-palette');
         var l = localStorage.getItem('lang');
         if (l) { d.setAttribute('data-lang', l); if (l === 'pt') d.lang = 'pt-BR'; }
       } catch (e) {}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-palette="omarchy">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,7 +15,7 @@
   <meta name="twitter:description" content="Associate Professor at PUCRS. Research in ML, Deep Learning, Fairness, and LLMs." />
   <meta name="twitter:image" content="https://lucaskup.github.io/img/perfilpucrs.jpg" />
   <title>Lucas Silveira Kupssinskü</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="favicon-omarchy.svg" />
   <script>
     // Apply stored theme/language before first paint to avoid a flash.
     (function () {
@@ -23,8 +23,7 @@
         var d = document.documentElement;
         d.setAttribute('data-theme', localStorage.getItem('theme') ||
           (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
-        var p = localStorage.getItem('palette');
-        if (p === 'omarchy') d.setAttribute('data-palette', p);
+        if (localStorage.getItem('palette') === 'dracula') d.removeAttribute('data-palette');
         var l = localStorage.getItem('lang');
         if (l) { d.setAttribute('data-lang', l); if (l === 'pt') d.lang = 'pt-BR'; }
       } catch (e) {}
@@ -329,6 +328,7 @@
         <div class="lecture-card">
           <div>
             <p class="lecture-name"><span class="lang lang-en">Theory of Computing</span><span class="lang lang-pt" lang="pt-BR">Teoria da Computação</span></p>
+            <a class="lecture-link" href="https://lucaskup.github.io/computing-theory-course/" target="_blank" rel="noopener"><span class="lang lang-en">Course materials →</span><span class="lang lang-pt" lang="pt-BR">Material da disciplina →</span></a>
           </div>
           <span class="lecture-level level-grad"><span class="lang lang-en">Graduate</span><span class="lang lang-pt" lang="pt-BR">Pós-graduação</span></span>
         </div>

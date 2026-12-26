@@ -1,8 +1,8 @@
 {
   "source": "OpenAlex",
   "profile": "https://openalex.org/A5046415913",
-  "updated": "2026-11-21",
-  "citations": 629,
+  "updated": "2026-12-26",
+  "citations": 670,
   "h_index": 10,
   "i10_index": 11,
   "by_year": [
@@ -16,27 +16,27 @@
     },
     {
       "year": 2021,
-      "citations": 27
+      "citations": 30
     },
     {
       "year": 2022,
-      "citations": 74
+      "citations": 77
     },
     {
       "year": 2023,
-      "citations": 100
+      "citations": 94
     },
     {
       "year": 2024,
-      "citations": 145
+      "citations": 139
     },
     {
       "year": 2025,
-      "citations": 138
+      "citations": 150
     },
     {
       "year": 2026,
-      "citations": 130
+      "citations": 165
     }
   ]
 }
